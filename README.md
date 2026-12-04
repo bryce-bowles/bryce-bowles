@@ -2,9 +2,9 @@
 
 **Senior Data Scientist | Applied Statistics, Machine Learning, and Decision Analytics**
 
-I apply data science to complex R&D, manufacturing, and operational problems where the analytical question, available data, and appropriate method are not always clear.
+I apply data science to complex manufacturing, R&D, and operational problems where the analytical question, available data, and appropriate method are not always clear.
 
-My work spans statistical modeling, machine learning, experimental and observational data analysis, process analytics, and reproducible analytical workflows. I focus on determining what the data can defensibly support, translating results into practical decisions, and avoiding unnecessary complexity when simpler methods provide stronger evidence.
+My work combines statistical modeling, machine learning, experimental analysis, process analytics, and reproducible workflows. I focus on framing the right problem, determining what the data can defensibly support, and translating analytical results into practical decisions.
 
 ## Areas of Focus
 
@@ -12,7 +12,8 @@ My work spans statistical modeling, machine learning, experimental and observati
 - Statistical modeling and experimental analysis
 - Predictive modeling and model validation
 - Time-dependent and grouped data
-- Analytical workflow design and reproducibility
+- Optimization and decision analytics
+- Reproducible analytical workflows
 - Technical communication and decision support
 
 ## Technical Environment
@@ -23,16 +24,19 @@ My work spans statistical modeling, machine learning, experimental and observati
 
 ## Selected Work
 
-My public repositories contain selected examples of analytical problem solving, optimization, modeling, and decision support. Most of my current work involves proprietary manufacturing and R&D data and therefore cannot be published publicly.
+### [Office Workspace Optimization](https://github.com/bryce-bowles/office-workspace-optimization)
+
+A constrained optimization model for allocating employees across a multilevel office environment while balancing workspace eligibility, team proximity, capacity, and relocation requirements.
+
+Additional public work is limited because most of my current projects involve proprietary manufacturing and R&D data that cannot be published.
 
 ## Background
 
-I hold a **Master of Decision Analytics from Virginia Commonwealth University**, completed with a 4.0 GPA while working full time in analytical and technical roles.
+Master of Decision Analytics, Virginia Commonwealth University
 
 ## Connect
 
-[LinkedIn](https://linkedin.com/in/bryce-bowles) · [GitHub](https://github.com/bryce-bowles)
-
+[LinkedIn](https://linkedin.com/in/bryce-bowles)
 
 <!--
 **bryce-bowles/bryce-bowles** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
